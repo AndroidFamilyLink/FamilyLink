@@ -58,7 +58,7 @@
 ### Kindersicherungen (Samsung)
 
 ![Kindersicherungen](Bilder/com.samsung.android.app.parentalcare.png)
-
+*Image cropped
 - **Paket:** `com.samsung.android.app.parentalcare`
 - **Android-Name:** Kindersicherungen
 - **Info:** Kindersicherungs-App von Samsung. Arbeitet teilweise mit Family Link zusammen.
