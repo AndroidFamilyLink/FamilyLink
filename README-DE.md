@@ -39,7 +39,7 @@
 
 - **Paket:** `com.google.android.gms`
 - **Android-Name:** Google Play-Dienste
-- **Info:** System-App von Google. Unterstützt teilweise die Durchsetzung von Sperren.
+- **Info:** **SYSTEM-APP** von Google. Unterstützt teilweise die Durchsetzung von Sperren.
 
 ---
 
@@ -50,7 +50,7 @@
 - **Paket:** `com.google.android.gms.supervision`
 - **Android-Name:** Jugendschutzeinstellungen
 - **Info:**
-  - **DEVICE OWNER | PROFILE OWNER | DEVICE ADMIN**
+  - **DEVICE OWNER | PROFILE OWNER | DEVICE ADMIN | SYSTEM-APP**
   - Zuständig für die Durchsetzung von Sperren und die Kommunikation mit den Google-Servern.
   - **Hauptkomponente der Kindersicherung.**
   - Schützt andere Komponenten vor der Deinstallation.
