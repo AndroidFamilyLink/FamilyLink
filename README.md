@@ -58,6 +58,7 @@
 ### Kindersicherungen (Samsung)
 
 ![Kindersicherungen](Bilder/com.samsung.android.app.parentalcare.png)
+
 *Bild verkleinert
 - **Paket:** `com.samsung.android.app.parentalcare`
 - **Android-Name:** Kindersicherungen
