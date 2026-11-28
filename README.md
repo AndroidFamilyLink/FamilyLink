@@ -39,7 +39,7 @@
 
 - **Package:** `com.google.android.gms`
 - **Android Name:** Google Play Services
-- **Info:** Google's system app. Partially assists in enforcing restrictions.
+- **Info:** **SYSTEM APP** by Google. Partially assists in enforcing restrictions.
 
 ---
 
@@ -50,7 +50,7 @@
 - **Package:** `com.google.android.gms.supervision`
 - **Android Name:** Parental Controls
 - **Info:**
-  - **DEVICE OWNER | PROFILE OWNER | DEVICE ADMIN**
+  - **DEVICE OWNER | PROFILE OWNER | DEVICE ADMIN | SYSTEM APP**
   - Responsible for enforcing restrictions and communicating with Google's servers.
   - **Main component of the parental control system.**
   - Protects other components from being uninstalled.
