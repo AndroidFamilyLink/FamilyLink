@@ -1,7 +1,7 @@
 
 **Sprachen:** Deutsch (ausgewählt) | [English](README.md)
 
-# Android-Systemkomponenten
+# Family Link Komponenten
 
 ### Family Link
 
