@@ -1,23 +1,25 @@
 
-# Android-Systemkomponenten
+**Languages:** [Deutsch](README-DE.md) | English (selected)
+
+# Android System Components
 
 ### Family Link
 
 ![Family Link](Bilder/com.google.android.apps.kids.familylink.png)
 
-- **Paket:** `com.google.android.apps.kids.familylink`
-- **Android-Name:** Family Link
-- **Info:** Elternkontroll-App von Google.
+- **Package:** `com.google.android.apps.kids.familylink`
+- **Android Name:** Family Link
+- **Info:** Parental control app by Google.
 
 ---
 
-### Jugendschutzeinstellungen
+### Parental Controls
 
-![Jugendschutzeinstellungen](Bilder/com.google.android.apps.kids.familylinkhelp.png)
+![Parental Controls](Bilder/com.google.android.apps.kids.familylinkhelp.png)
 
-- **Paket:** `com.google.android.apps.kids.familylinkhelp`
-- **Android-Name:** Jugendschutzeinstellungen
-- **Info:** Bildschirmzeit-Dashboard-App für Kinder.
+- **Package:** `com.google.android.apps.kids.familylinkhelp`
+- **Android Name:** Parental Controls
+- **Info:** Screen time dashboard app for children.
 
 ---
 
@@ -25,41 +27,40 @@
 
 ![Family Link Manager](Bilder/com.google.android.apps.kids.familylinkmanager.png)
 
-- **Paket:** `com.google.android.apps.kids.familylinkmanager`
-- **Android-Name:** Family Link Manager
-- **Info:** **SYSTEM-APP** – Zuständig für die Installation von Family Link und die Durchsetzung von Sperren.
+- **Package:** `com.google.android.apps.kids.familylinkmanager`
+- **Android Name:** Family Link Manager
+- **Info:** **SYSTEM APP** – Responsible for installing Family Link and enforcing restrictions.
 
 ---
 
-### Google Play-Dienste
+### Google Play Services
 
-![Google Play-Dienste](Bilder/com.google.android.gms.png)
+![Google Play Services](Bilder/com.google.android.gms.png)
 
-- **Paket:** `com.google.android.gms`
-- **Android-Name:** Google Play-Dienste
-- **Info:** System-App von Google. Unterstützt teilweise die Durchsetzung von Sperren.
+- **Package:** `com.google.android.gms`
+- **Android Name:** Google Play Services
+- **Info:** Google's system app. Partially assists in enforcing restrictions.
 
 ---
 
-### Jugendschutzeinstellungen (Systemkomponente)
+### Parental Controls (System Component)
 
-![Jugendschutzeinstellungen](Bilder/com.google.android.gms.supervision.png)
+![Parental Controls](Bilder/com.google.android.gms.supervision.png)
 
-- **Paket:** `com.google.android.gms.supervision`
-- **Android-Name:** Jugendschutzeinstellungen
+- **Package:** `com.google.android.gms.supervision`
+- **Android Name:** Parental Controls
 - **Info:**
   - **DEVICE OWNER | PROFILE OWNER | DEVICE ADMIN**
-  - Zuständig für die Durchsetzung von Sperren und die Kommunikation mit den Google-Servern.
-  - **Hauptkomponente der Kindersicherung.**
-  - Schützt andere Komponenten vor der Deinstallation.
+  - Responsible for enforcing restrictions and communicating with Google's servers.
+  - **Main component of the parental control system.**
+  - Protects other components from being uninstalled.
 
 ---
 
-### Kindersicherungen (Samsung)
+### Parental Controls (Samsung)
 
-![Kindersicherungen](Bilder/com.samsung.android.app.parentalcare.png)
+![Parental Controls](Bilder/com.samsung.android.app.parentalcare.png)
 
-*Bild verkleinert
-- **Paket:** `com.samsung.android.app.parentalcare`
-- **Android-Name:** Kindersicherungen
-- **Info:** Kindersicherungs-App von Samsung. Arbeitet teilweise mit Family Link zusammen.
+- **Package:** `com.samsung.android.app.parentalcare`
+- **Android Name:** Parental Controls
+- **Info:** Samsung's parental control app. Partially works together with Family Link.
