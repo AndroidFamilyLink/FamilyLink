@@ -60,6 +60,7 @@
 ### Parental Controls (Samsung)
 
 ![Parental Controls](Bilder/com.samsung.android.app.parentalcare.png)
+
 *Image cropped
 - **Package:** `com.samsung.android.app.parentalcare`
 - **Android Name:** Parental Controls
