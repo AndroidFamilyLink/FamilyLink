@@ -61,6 +61,7 @@
 
 ![Parental Controls](Bilder/com.samsung.android.app.parentalcare.png)
 
+*Image cropped
 - **Package:** `com.samsung.android.app.parentalcare`
 - **Android Name:** Parental Controls
 - **Info:** Samsung's parental control app. Partially works together with Family Link.
