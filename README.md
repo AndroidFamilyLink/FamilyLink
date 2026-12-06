@@ -10,6 +10,7 @@
 - **Package:** `com.google.android.apps.kids.familylink`
 - **Android Name:** Family Link
 - **Info:** Parental control app by Google.
+- **Play Store Link:** 
 
 ---
 
@@ -20,6 +21,7 @@
 - **Package:** `com.google.android.apps.kids.familylinkhelp`
 - **Android Name:** Parental Controls
 - **Info:** Screen time dashboard app for children.
+- **Play Store Link:** 
 
 ---
 
@@ -30,6 +32,7 @@
 - **Package:** `com.google.android.apps.kids.familylinkmanager`
 - **Android Name:** Family Link Manager
 - **Info:** **SYSTEM APP** – Responsible for installing Family Link and enforcing restrictions.
+- **Play Store Link:** 
 
 ---
 
@@ -40,6 +43,7 @@
 - **Package:** `com.google.android.gms`
 - **Android Name:** Google Play Services
 - **Info:** **SYSTEM APP** by Google. Partially assists in enforcing restrictions.
+- **Play Store Link:** 
 
 ---
 
@@ -48,12 +52,13 @@
 ![Parental Controls](Bilder/com.google.android.gms.supervision.png)
 
 - **Package:** `com.google.android.gms.supervision`
-- **Android Name:** Parental Controls
+- **Android Name:** System Parental Controls
 - **Info:**
   - **DEVICE OWNER | PROFILE OWNER | DEVICE ADMIN | SYSTEM APP**
   - Responsible for enforcing restrictions and communicating with Google's servers.
   - **Main component of the parental control system.**
   - Protects other components from being uninstalled.
+- **Play Store Link:** 
 
 ---
 
@@ -65,3 +70,4 @@
 - **Package:** `com.samsung.android.app.parentalcare`
 - **Android Name:** Parental Controls
 - **Info:** Samsung's parental control app. Partially works together with Family Link.
+- **Galaxy Store Link:** 
